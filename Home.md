@@ -43,9 +43,9 @@ require_once __DIR__ . '/../../bitrix/modules/sprint.migration/tools/migrate.php
 * php migrate.php add (создать новую миграцию)
 * php migrate.php ls  (показать список миграций )
 * php migrate.php up (накатить все миграции) 
-* php migrate.php up <version> (накатить выбранную миграцию)
+* php migrate.php up version (накатить выбранную миграцию)
 * php migrate.php down (откатить все миграции)
-* php migrate.php down <version> (откатить выбранную миграцию)
+* php migrate.php down version (откатить выбранную миграцию)
 
 Все команды: https://github.com/andreyryabin/sprint.migration/blob/master/commands.txt
 
@@ -156,8 +156,6 @@ class Version20150520000001 extends Version {
 Примеры:
 * php migrate.php ls --config=release001 (переключить конфиг на release001 и посмотреть список миграций)
 * php migrate.php up --config=release002 (переключить конфиг на release002 и накатить все миграции)
-
-Модуль запомнит выбранный конфиг после переключения
 
 Пример фильтрации списка миграций
 -------------------------
