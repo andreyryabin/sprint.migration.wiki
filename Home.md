@@ -6,6 +6,7 @@
 
 Особая благодарность
 -------------------------
+Самой лучше IDE на свете!
 [![Phpstorm](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/phpstorm.png)](https://www.jetbrains.com/?from=sprint.migration)
 
 А также всем помощникам!
