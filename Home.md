@@ -3,7 +3,14 @@
 * Composer: [https://packagist.org/packages/andreyryabin/sprint.migration](https://packagist.org/packages/andreyryabin/sprint.migration)
 * Документация: [https://github.com/andreyryabin/sprint.migration/wiki](https://github.com/andreyryabin/sprint.migration/wiki)
 * Материалы: [https://dev.1c-bitrix.ru/search/?tags=sprint.migration](https://dev.1c-bitrix.ru/search/?tags=sprint.migration)
-* ![phpstorm](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/phpstorm.png) [https://www.jetbrains.com/?from=sprint.migration](https://www.jetbrains.com/?from=sprint.migration)
+
+Особая благодарность
+-------------------------
+![phpstorm](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/phpstorm.png) [https://www.jetbrains.com/?from=sprint.migration](https://www.jetbrains.com/?from=sprint.migration)
+
+а также всем помощникам!
+[https://github.com/andreyryabin/sprint.migration/blob/master/contributors.txt](https://github.com/andreyryabin/sprint.migration/blob/master/contributors.txt)
+
 
 Установка через composer
 -------------------------
