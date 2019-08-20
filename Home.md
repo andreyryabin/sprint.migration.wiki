@@ -51,8 +51,11 @@ require_once __DIR__ . '/../../bitrix/modules/sprint.migration/tools/migrate.php
 
 Скриншоты
 -------------------------
-![админка](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/bitrix-sprint-migration-1.png)
-![админка](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/bitrix-sprint-migration-2.png)
+Админка миграций
+![bitrix-sprint-migration-1.png](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/bitrix-sprint-migration-1.png)
+
+Формы создания миграций
+![bitrix-sprint-migration-2.png](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/bitrix-sprint-migration-2.png)
 
 
 Пример файла миграции
