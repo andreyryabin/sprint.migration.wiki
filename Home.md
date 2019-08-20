@@ -6,8 +6,7 @@
 
 Особая благодарность
 -------------------------
-![phpstorm](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/phpstorm.png) 
-
+![https://www.jetbrains.com/?from=sprint.migration](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/phpstorm.png) 
 [https://www.jetbrains.com/?from=sprint.migration](https://www.jetbrains.com/?from=sprint.migration)
 
 А также всем помощникам!
