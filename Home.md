@@ -122,7 +122,6 @@ class Version20150520000001 extends Version {
   'migration_table' => '',
   'migration_extend_class' => '',
   'version_prefix' => '',
-  'tracker_task_url' => '',
   'stop_on_errors' => false,
   'show_admin_interface' => true,
   'console_user' => 'admin',
@@ -138,9 +137,6 @@ class Version20150520000001 extends Version {
 **migration_table** - таблица в бд с миграциями, по умолчанию sprint_migration_versions
 
 **migration_extend_class** - класс, от которого наследуются миграции, по умолчанию Version (ваш класс должен наследоваться от Version)
-
-**tracker_task_url** - Шаблон ссылки на задачу в трекере, в описании миграции можно указать номер задачи, например #12345, а в шаблоне должна быть конструкция $1, 
-например http://www.redmine.org/issues/$1/, работает только в админке
 
 **version_prefix** - Заголовок класса миграции, по умолчанию Version (полное имя класса состоит из заголовка и даты)
 
