@@ -4,15 +4,6 @@
 * Документация: [https://github.com/andreyryabin/sprint.migration/wiki](https://github.com/andreyryabin/sprint.migration/wiki)
 * Материалы: [https://dev.1c-bitrix.ru/community/webdev/user/39653/blog/](https://dev.1c-bitrix.ru/community/webdev/user/39653/blog/)
 
-Особая благодарность
--------------------------
-Самой лучшей IDE на свете!\
-[![Phpstorm](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/phpstorm.png)](https://www.jetbrains.com/?from=sprint.migration)
-
-А также всем помощникам!\
-[https://github.com/andreyryabin/sprint.migration/blob/master/contributors.txt](https://github.com/andreyryabin/sprint.migration/blob/master/contributors.txt)
-
-
 Установка через composer
 -------------------------
 Пример вашего composer.json с установкой модуля в local/modules/
@@ -150,6 +141,7 @@ class Version20150520000001 extends Version {
 
 **version_filter** - Массив, по которому будет фильтроваться и выполняться список миграций
 
+**version_name_template** - Шаблон названия файла миграции, должен содержать строки #NAME# и #TIMESTAMP#
 
 Ни один из параметров не является обязательным.
 
@@ -164,6 +156,24 @@ class Version20150520000001 extends Version {
 Примеры:
 * php migrate.php ls --config=release001 (переключить конфиг на release001 и посмотреть список миграций)
 * php migrate.php up --config=release002 (переключить конфиг на release002 и накатить все миграции)
+
+
+Тегирование миграций
+-------------------------
+При установке новых миграций их можно пометить произвольным тегом: 
+* php bin/migrate up --add-tag=release001
+* php bin/migrate up Version2019020200000 --add-tag=release001
+
+Это бывает удобно в случае отката релиза, когда требуется вернуть его в начальное состояние, 
+при условии что написан код отката 
+
+Откат миграций по тегу:
+php bin/migrate down --tag=release001
+
+* Тег можно поставить только установленной миграции, он хранится в табличке миграций в базе данных
+* По тегу можно искать миграции в админке через поле поиска
+* По тегу можно отфильтровать список миграций в консоли
+* При откате миграции тег сбрасывается, так как удаляется запись о миграции из базы данных
 
 Пример фильтрации списка миграций
 -------------------------
