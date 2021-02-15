@@ -125,7 +125,7 @@ class Version20150520000001 extends Version {
 
 **migration_dir** - директория для миграций (относительно $_SERVER["DOCUMENT_ROOT"]), по умолчанию: **/local/php_interface/migrations** или **/bitrix/php_interface/migrations**
 
-**migration_dir_absolute** true или false, флаг для указания является ли путь migration_dir абсолютным или надо добавить к нему $_SERVER["DOCUMENT_ROOT"]
+**migration_dir_absolute** - true или false, флаг для указания является ли путь migration_dir абсолютным или надо добавить к нему $_SERVER["DOCUMENT_ROOT"]
 
 **migration_table** - таблица в бд с миграциями, по умолчанию sprint_migration_versions
 
