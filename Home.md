@@ -73,14 +73,23 @@ namespace Sprint\Migration;
 
 class Version20150520000001 extends Version {
 
-    protected $description = "";
+    protected $description = "Создание инфоблока новости";
 
-    public function up(){
-        //
+    public function up(): void
+    {
+        $helper = $this->getHelperManager();
+        $helper->Iblock()->saveIblock([
+            'CODE' => 'news',
+            'NAME' => 'Новости',
+            'LID' => ['s1'],
+            'IBLOCK_TYPE_ID' => 'content',
+        ]);
     }
 
-    public function down(){
-        //
+    public function down(): void
+    {
+        $helper = $this->getHelperManager();
+        $helper->Iblock()->deleteIblockIfExists('news', 'content');
     }
 }
 ```
@@ -90,11 +99,11 @@ class Version20150520000001 extends Version {
 
 Все примеры: https://github.com/andreyryabin/sprint.migration/tree/master/examples
 
-Состояния миграций
+Статусы миграций
 -------------------------
-* New                               Новая миграция (только файл)
-* Installed                         Установленная миграция (файл + запись об установке)
-* Unknown                           Неизвестная миграция (только запись об установке)
+* new - новая миграция, только файл
+* installed - установленная миграция, файл + запись об установке
+* unknown - неизвестная миграция, только запись об установке
 
 Информация для разработчиков
 --------------------------------
