@@ -66,7 +66,7 @@ class ContentBlockBuilder extends VersionBuilder
 Уберите isEnabled() - метод тоже никогда не работал как нужно, он вызывался уже в конструкторе хелпера и бросал исключение.
 Он неявно делал загрузку зависимых модулей и предикатом не был.
 
-Уберите parent::__construct(); - теперь конструктора в Helper нет создавайте его явно и явно загружайте зависимости.
+Уберите parent::__construct(); - теперь конструктора в Helper нет, создавайте его явно и явно загружайте зависимости.
 
 * checkModules(array $modules) - теперь не возвращает bool - он загружает зависимые модули и бросает исключение если не удалось.
 * checkClasses(array $classes) - новый метод, загружает классы через class_exists() и бросает исключение если не удалось.
@@ -77,20 +77,14 @@ class ContentBlockBuilder extends VersionBuilder
 <?php
 class ContentBlockHelperOld extends Helper
 {
-    private int $blocksIblockId;
-
-    private IblockHelper $iblockHelper;
-
     public function __construct()
     {
-        parent::__construct();
+        parent::__construct(); //убираем вызов
 
-        $this->iblockHelper = new IblockHelper();
-
-        $this->blocksIblockId = $this->iblockHelper->getIblockIdIfExists('blocks', 'content');
+        //...
     }
 
-    public function isEnabled(): bool
+    public function isEnabled(): bool  //убираем метод
     {
         return $this->checkModules(['iblock']);
     }
@@ -105,10 +99,7 @@ class ContentBlockHelperOld extends Helper
 <?php
 class ContentBlockHelper extends Helper
 {
-    private int $blocksIblockId;
-
-    private IblockHelper $iblockHelper;
-    
+  
     /**
      * @throws HelperException
      */
@@ -136,8 +127,9 @@ class ContentBlockHelper extends Helper
 * $this-makeNonEmptyArray(...)
 * $this-export(...)
 * $this-unsetKeys(...)
+* и т.д. 
 
-и т.д. вынесены в Sprint\Migration\Helpers\ArrayHelper - сделаны публичными и статическими.
+вынесены в Sprint\Migration\Helpers\ArrayHelper - сделаны публичными и статическими.
 
 
 ### Замена полей у форм (необязательно)
