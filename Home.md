@@ -1,3 +1,16 @@
+Скриншоты
+-------------------------
+Админка миграций
+![bitrix-sprint-migration-1.png](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/bitrix-sprint-migration-1.png)
+
+Формы создания миграций
+![bitrix-sprint-migration-2.png](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/bitrix-sprint-migration-2.png)
+
+Консоль
+![bitrix-sprint-migration-3.png](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/bitrix-sprint-migration-3.png)
+![bitrix-sprint-migration-4.png](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/bitrix-sprint-migration-4.png)
+![bitrix-sprint-migration-5.png](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/bitrix-sprint-migration-5.png)
+
 Установка через composer
 -------------------------
 Пример вашего composer.json с установкой модуля в local/modules/
@@ -42,15 +55,6 @@ require_once __DIR__ . '/../../bitrix/modules/sprint.migration/tools/migrate.php
 * php migrate.php down [version] (откатить выбранную миграцию)
 
 Все команды: https://github.com/andreyryabin/sprint.migration/blob/master/commands.txt
-
-
-Скриншоты
--------------------------
-Админка миграций
-![bitrix-sprint-migration-1.png](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/bitrix-sprint-migration-1.png)
-
-Формы создания миграций
-![bitrix-sprint-migration-2.png](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/bitrix-sprint-migration-2.png)
 
 
 Пример файла миграции
