@@ -1,6 +1,7 @@
 Обновление до 6 версии
 -------------------------
 Уважаемые разработчики, не спешите обновляться на продакшене. 
+
 Проверьте работу своих интеграций с модулем на тестовом стенде.
  
 Некоторые ваши формы могут сломаться, они отобразятся в списке форм как "сломанные", с указанием причины.
@@ -13,9 +14,9 @@
 * Уберите isBuilderEnabled() - теперь его нет, он задумывался как предикат, однако ловил исключение от инициализации хелпера, 
 вызов которого запускал загрузку зависимых модулей через checkModules(). 
 
-
 **Плохой пример**
-```
+
+```php
 <?php
 class ContentBlockBuilderOld extends VersionBuilder
 {
@@ -39,12 +40,11 @@ class ContentBlockBuilderOld extends VersionBuilder
 
 **Хороший пример**
 
-Добавлен метод $this->setEnabled(bool), который включает или отключает отображение формы в списке.
+* Добавлен метод $this->setEnabled(bool), который включает или отключает отображение формы в списке.
+* Добавлен метод $this->getHelperManager()->has(helper::class), который проверяет доступность хелпера по имени класса.
 
-Добавлен метод $this->getHelperManager()->has(IblockHelper::class), который проверяет доступность хелпера по имени класса.
 
-
-```
+```php
 <?php
 class ContentBlockBuilder extends VersionBuilder
 {
@@ -68,11 +68,12 @@ class ContentBlockBuilder extends VersionBuilder
 
 Уберите parent::__construct(); - теперь конструктора в Helper нет создавайте его явно и явно загружайте зависимости.
 
-checkModules(array $modules) - теперь не возвращает bool - он загружает зависимые модули и бросает исключение если не удалось.
-checkClasses(array $classes) - новый метод, загружает классы через class_exists() и бросает исключение если не удалось.
+* checkModules(array $modules) - теперь не возвращает bool - он загружает зависимые модули и бросает исключение если не удалось.
+* checkClasses(array $classes) - новый метод, загружает классы через class_exists() и бросает исключение если не удалось.
 
 **Плохой пример**
-```
+
+```php
 <?php
 class ContentBlockHelperOld extends Helper
 {
@@ -100,7 +101,7 @@ class ContentBlockHelperOld extends Helper
 
 Явно указывайте зависимости в своих хелперах и бросайте исключение HelperException, если его не удаётся инициализировать.  
 
-```
+```php
 <?php
 class ContentBlockHelper extends Helper
 {
@@ -142,7 +143,8 @@ class ContentBlockHelper extends Helper
 ### Замена полей у форм (необязательно)
 
 Новые методы для отображения полей на формах
-```
+
+```php
 <?php
     /**
      * Показать поле в форме (без возврата значения).
@@ -166,7 +168,8 @@ class ContentBlockHelper extends Helper
 * Меняем addFieldAndReturn(string $code, array $field) на askField(string $code, BuilderField $field)
 
 **Плохой пример**
-```
+
+```php
 <?php
 class ContentBlockBuilder extends VersionBuilder
 {
@@ -219,7 +222,8 @@ class ContentBlockBuilder extends VersionBuilder
 ```
 
 **Хороший пример**
-```
+
+```php
 <?php
 class ContentBlockBuilder extends VersionBuilder
 {
