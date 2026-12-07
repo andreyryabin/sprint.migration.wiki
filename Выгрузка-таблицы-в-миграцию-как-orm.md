@@ -1,7 +1,7 @@
 Сейчас есть такая практика:
 
 1) создаём orm-классы для своих таблиц
-```
+```php
 <?php
 
 namespace Table\Bitrix\Form;
@@ -48,7 +48,7 @@ class FormGroupsTable extends DataManager
 ```
 
 2) переносим их в миграциях
-```
+```php
     public function up()
     {
         $helper = $this->getHelperManager();
