@@ -29,8 +29,7 @@
 
 Консоль
 -------------------------
-Работа в консоли
-https://github.com/andreyryabin/sprint.migration/wiki/Работа-в-консоли
+> https://github.com/andreyryabin/sprint.migration/wiki/Работа-в-консоли
 
 ### Список миграций
 ![bitrix-sprint-migration-3.png](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/bitrix-sprint-migration-3.png)
@@ -40,6 +39,18 @@ https://github.com/andreyryabin/sprint.migration/wiki/Работа-в-консо
 
 ### Создание миграции
 ![bitrix-sprint-migration-5.png](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/bitrix-sprint-migration-5.png)
+
+Примеры команд
+-------------------------
+* php migrate.php bs (список форм для создания миграций)
+* php migrate.php make [builder] (создать новую миграцию используя форму)
+* php migrate.php ls  (показать список миграций)
+* php migrate.php up (накатить все миграции)
+* php migrate.php up [version] (накатить выбранную миграцию)
+* php migrate.php down (откатить все миграции)
+* php migrate.php down [version] (откатить выбранную миграцию)
+
+Все команды: https://github.com/andreyryabin/sprint.migration/blob/master/commands.txt
 
 Установка через composer
 -------------------------
@@ -58,33 +69,6 @@ https://github.com/andreyryabin/sprint.migration/wiki/Работа-в-консо
 
 ```
 
-Консоль
--------------------------
-Для работы через консоль используется скрипт 
-/bitrix/modules/sprint.migration/tools/migrate.php
-
-Можно запускать его напрямую или сделать алиас, 
-создав файл, например, /local/bin/migrate.php и прописав в нем:
-
-```
-#!/usr/bin/env php
-<?php
-
-require_once __DIR__ . '/../../bitrix/modules/sprint.migration/tools/migrate.php';
-
-```
-
-Примеры команд
--------------------------
-* php migrate.php bs (список форм для создания миграций)
-* php migrate.php make [builder] (создать новую миграцию используя форму)
-* php migrate.php ls  (показать список миграций)
-* php migrate.php up (накатить все миграции) 
-* php migrate.php up [version] (накатить выбранную миграцию)
-* php migrate.php down (откатить все миграции)
-* php migrate.php down [version] (откатить выбранную миграцию)
-
-Все команды: https://github.com/andreyryabin/sprint.migration/blob/master/commands.txt
 
 
 Пример файла миграции
