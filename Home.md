@@ -10,16 +10,14 @@
 
 Работает и в админке (удобный интерфейс), и в консоли (быстрые команды для CI/CD).
 
-Что нового в 6.0
--------------------------
-* Фронтенд переписан на ui.vue3, бекенд на D7-контроллеры (убрал jquery, $_POST и прочее легаси).
-* Автоматическое описание миграций (вы видите, что именно изменится, до применения).
-* Поддержка bitrix-console (удобно для CI/CD).
-* Типизированные поля форм (StringField, TextareaField, CheckboxListField).
+## Большой разбор на BXmax!
+![bxmaxreview6](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/bxmaxreview6.png)
+
+> https://bxmax.ru/blog/sprint-migration-6
 
 Как обновиться до 6.0
 -------------------------
-https://github.com/andreyryabin/sprint.migration/wiki/Обновление-до-версии-6
+> https://github.com/andreyryabin/sprint.migration/wiki/Обновление-до-версии-6
 
 Админка
 -------------------------
