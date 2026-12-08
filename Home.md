@@ -55,7 +55,7 @@
 Установка через composer
 -------------------------
 Пример вашего composer.json с установкой модуля в local/modules/
-```
+```json
 {
   "extra": {
     "installer-paths": {
@@ -75,7 +75,7 @@
 -------------------------
 /bitrix/php_interface/migrations/Version20150520000001.php
 
-```
+```php
 <?php
 namespace Sprint\Migration;
 
