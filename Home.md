@@ -11,8 +11,7 @@
 Работает и в админке (удобный интерфейс), и в консоли (быстрые команды для CI/CD).
 
 ## Большой разбор на BXmax!
-![bxmaxreview6](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/bxmaxreview6.png)
-
+[![bxmaxreview6](https://raw.githubusercontent.com/wiki/andreyryabin/sprint.migration/assets/bxmaxreview6.png)](https://bxmax.ru/blog/sprint-migration-6)
 > https://bxmax.ru/blog/sprint-migration-6
 
 Как обновиться до 6.0
